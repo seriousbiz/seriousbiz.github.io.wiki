@@ -1,3 +1,4 @@
-Welcome to the seriousbiz.github.io wiki!
+# Welcome to the seriousbiz wiki!
 
-[Theme Proposals](Theme Proposals)
+- [Game Voting](Game Voting)
+- [Theme Proposals](Theme Proposals)
