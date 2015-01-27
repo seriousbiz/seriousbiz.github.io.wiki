@@ -6,7 +6,7 @@ Theme: Maze
 
 # February 2015
 
-- Andy: gravity-based game (votes: 0)
+- Andy: gravity (votes: 0)
 - Michael: {TBD} (votes: 0)
 - Franco: {TBD} (votes: 0)
 - Jason: {TBD} (votes: 0)
