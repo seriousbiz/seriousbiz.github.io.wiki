@@ -1,10 +1,10 @@
 For each month, each participant should vote for a theme.  You have one 2-point vote, and one 1-point vote.
 
-# January 2014
+# January 2015
 
 Theme: Maze
 
-# February 2014
+# February 2015
 
 - Andy: gravity-based game (votes: 0)
 - Michael: {TBD} (votes: 0)
