@@ -4,7 +4,7 @@ Theme: Maze
 
 # February 2014
 
-- Andy: top-down shoot-em-up (votes: 0)
+- Andy: gravity-based game (votes: 0)
 - Michael: {TBD} (votes: 0)
 - Franco: {TBD} (votes: 0)
 - Jason: {TBD} (votes: 0)
