@@ -1,3 +1,5 @@
+For each month, each participant should vote for a theme.  You have one 2-point vote, and one 1-point vote.
+
 # January 2014
 
 Theme: Maze
