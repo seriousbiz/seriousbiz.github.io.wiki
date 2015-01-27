@@ -5,8 +5,10 @@ Theme: Maze
 # February 2014
 
 - Andy: top-down shoot-em-up (votes: 0)
-- Michael: {tbd} (votes: 0)
-- Franco: {tbd} (votes: 0)
-- Jason: {tbd} (votes: 0)
-- Earle: {tbd} (votes: 0)
-- Tom: {tbd} (votes: 0)
+- Michael: {TBD} (votes: 0)
+- Franco: {TBD} (votes: 0)
+- Jason: {TBD} (votes: 0)
+- Earle: {TBD} (votes: 0)
+- Tom: {TBD} (votes: 0)
+
+Theme: {TBD}
